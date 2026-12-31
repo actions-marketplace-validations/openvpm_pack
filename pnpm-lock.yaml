@@ -190,7 +190,7 @@ importers:
         version: 3.0.1
       '@openvpm/schema':
         specifier: github:openvpm/schemas
-        version: https://codeload.github.com/openvpm/schemas/tar.gz/50ba4a7a45f43003f666994d338928def6f3f68b
+        version: https://codeload.github.com/openvpm/schemas/tar.gz/2e25d8dd10d24e2d9bb90bf368f904f7c7a5d8ba
       archiver:
         specifier: ^8.0.0
         version: 8.0.0(bare-buffer@3.7.4)
@@ -268,8 +268,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@openvpm/schema@https://codeload.github.com/openvpm/schemas/tar.gz/50ba4a7a45f43003f666994d338928def6f3f68b':
-    resolution: {gitHosted: true, integrity: sha512-FsD8X+vjsaP66xY6Qb1aSZT+uJXlNMjGYr59LT89/ydCYxPTuhApmfewxZ79p64FTZ2NaTgE2uH7XoGwhQsr2g==, tarball: https://codeload.github.com/openvpm/schemas/tar.gz/50ba4a7a45f43003f666994d338928def6f3f68b}
+  '@openvpm/schema@https://codeload.github.com/openvpm/schemas/tar.gz/2e25d8dd10d24e2d9bb90bf368f904f7c7a5d8ba':
+    resolution: {gitHosted: true, integrity: sha512-kemJvDPbsbl2OZ2RNXobVnBxasrfFkN1Z+2mG+I1epo8mobj+ufNTSkeQ63uiIq2utIjMGvmWVDqMomD5lg5Hw==, tarball: https://codeload.github.com/openvpm/schemas/tar.gz/2e25d8dd10d24e2d9bb90bf368f904f7c7a5d8ba}
     version: 1.0.0
 
   '@trivago/prettier-plugin-sort-imports@7.0.0':
@@ -763,7 +763,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.3
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@openvpm/schema@https://codeload.github.com/openvpm/schemas/tar.gz/50ba4a7a45f43003f666994d338928def6f3f68b':
+  '@openvpm/schema@https://codeload.github.com/openvpm/schemas/tar.gz/2e25d8dd10d24e2d9bb90bf368f904f7c7a5d8ba':
     dependencies:
       zod: 4.6.7
 
